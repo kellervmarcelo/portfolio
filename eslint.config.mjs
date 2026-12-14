@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Handoff de design: referência, não é código do app.
+    "docs/**",
   ]),
 ]);
 

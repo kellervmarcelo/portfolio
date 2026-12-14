@@ -1,0 +1,628 @@
+{
+  "pt": {
+    "nav": {
+      "results": "Resultados",
+      "exp": "Experiência",
+      "proj": "Projeto",
+      "stack": "Stack",
+      "contact": "Contato"
+    },
+    "role": "Front-end Engineer Sênior",
+    "location": "Criciúma, SC, Brasil · Remoto",
+    "heroLine": "Mais de 5 anos construindo interfaces em Vue e Nuxt, com foco em performance e Core Web Vitals, em uma plataforma com milhões de acessos diários.",
+    "ctaExp": "Ver experiência",
+    "ctaContact": "Entrar em contato",
+    "ctaCv": "Baixar currículo (PDF)",
+    "ctaCvShort": "Baixar CV",
+    "form": {
+      "stepOf": "de 3",
+      "q1": "Como você se chama?",
+      "ph1": "Seu nome",
+      "q2": "Sobre o que você quer falar?",
+      "opts": [
+        {
+          "t": "Uma vaga de front-end"
+        },
+        {
+          "t": "Um projeto freelance"
+        },
+        {
+          "t": "Só trocar uma ideia"
+        }
+      ],
+      "q3": "Como posso te responder?",
+      "phEmail": "voce@empresa.com",
+      "phMsg": "Quer acrescentar algo? (opcional)",
+      "next": "Continuar",
+      "back": "Voltar",
+      "send": "Enviar",
+      "errName": "Diga seu nome para continuar.",
+      "errEmail": "Informe um e-mail válido.",
+      "thanks": "Obrigado,",
+      "thanks2": "recebi sua mensagem. Respondo em breve.",
+      "again": "Enviar outra mensagem",
+      "or": "Ou escreva direto para"
+    },
+    "flipPre": "Interfaces com foco em",
+    "flip": [
+      {
+        "t": "performance"
+      },
+      {
+        "t": "Core Web Vitals"
+      },
+      {
+        "t": "SEO técnico"
+      },
+      {
+        "t": "arquitetura"
+      }
+    ],
+    "sum": [
+      {
+        "k": "Hoje",
+        "v": "Freelancer, full-stack"
+      },
+      {
+        "k": "Base",
+        "v": "Vue · Nuxt · TypeScript"
+      },
+      {
+        "k": "Foco",
+        "v": "Core Web Vitals · SEO técnico"
+      },
+      {
+        "k": "Experiência",
+        "v": "5+ anos"
+      },
+      {
+        "k": "Formação",
+        "v": "Ciência da Computação · UNESC"
+      }
+    ],
+    "resultsTitle": "Resultados mensuráveis",
+    "results": [
+      {
+        "delta": "−38%",
+        "label": "Bundle JS",
+        "before": "4.816 KB",
+        "after": "2.989 KB",
+        "text": "Em um trimestre, separando dependências de terceiros e eliminando duplicações."
+      },
+      {
+        "delta": "−91%",
+        "label": "Peso das fontes",
+        "before": "351 KB",
+        "after": "32 KB",
+        "text": "Subsetting feito junto ao time de UI/UX: de 8 para 4 arquivos."
+      },
+      {
+        "delta": "+30%",
+        "label": "Performance da listagem",
+        "before": "—",
+        "after": "Nota 98",
+        "text": "Reconstrução da página principal do produto, com SSR em Blade e Vue só nos pontos interativos. Nota 98 em acessibilidade, SEO e boas práticas. Lançamento nacional em nov/2023."
+      },
+      {
+        "delta": "+7",
+        "label": "Pontos no Lighthouse",
+        "before": "—",
+        "after": "—",
+        "text": "Priorização de recursos críticos reorganizada a partir dos Core Web Vitals."
+      }
+    ],
+    "expTitle": "Experiência",
+    "jobs": [
+      {
+        "org": "Freelancer",
+        "stack": [
+          "PHP",
+          "Vue.js",
+          "Nuxt",
+          "Vercel",
+          "Google Sheets",
+          "Apps Script"
+        ],
+        "where": "Remoto",
+        "period": "jun 2026 – atual",
+        "roles": [
+          {
+            "title": "Desenvolvedor Full-stack",
+            "period": "",
+            "points": [
+              {
+                "t": "Diagnostiquei um SaaS em PHP em produção e corrigi falhas críticas de segurança (backups e credenciais expostos publicamente); organizei o versionamento e entreguei melhorias de UX e conversão."
+              },
+              {
+                "t": "Desenvolvi e publiquei em Nuxt o site de um clube do livro (Vercel), com Google Sheets via Apps Script como backend leve."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "org": "Atlas Technologies",
+        "stack": [
+          "Vue",
+          "Nuxt 2/3",
+          "TypeScript",
+          "Vue i18n",
+          "Blade (SSR)",
+          "Laravel",
+          "Driver.js",
+          "Lighthouse",
+          "Core Web Vitals"
+        ],
+        "where": "Remoto",
+        "period": "mar 2022 – jan 2026",
+        "roles": [
+          {
+            "title": "Front-end Engineer Sênior I",
+            "period": "dez 2024 – jan 2026",
+            "points": [
+              {
+                "t": "Consultor técnico de front-end de três times, com code review voltado a performance, Core Web Vitals, SEO técnico e arquitetura."
+              },
+              {
+                "t": "Avaliei RFCs e documentos técnicos e apoiei Tech Leads e PMs na priorização de roadmap e na análise de impacto técnico."
+              },
+              {
+                "t": "Conduzi auditorias de performance (LCP e payload) nas páginas principais e participei da migração de Nuxt 2 para Nuxt 3."
+              },
+              {
+                "t": "Criei um componente centralizado de feature flags (Vue/TypeScript), o checklist de code review e a wiki de onboarding de consultores."
+              },
+              {
+                "t": "Participei da avaliação mensal de desenvolvedores e da criação de PDIs."
+              }
+            ]
+          },
+          {
+            "title": "Front-end Engineer Pleno III",
+            "period": "fev 2024 – dez 2024",
+            "points": [
+              {
+                "t": "Iniciativa Performance Advocates: análise de gargalos de performance e SEO na plataforma."
+              },
+              {
+                "t": "Reduzi o bundle JS em 38% e o peso das fontes em 91%; ganhei 7 pontos de Lighthouse repriorizando recursos críticos."
+              },
+              {
+                "t": "Propus a indexação dos filtros da listagem, que originou novas páginas de SEO; participei da internacionalização para o Reino Unido com Vue i18n."
+              },
+              {
+                "t": "Documentações de boas práticas adotadas como referência pelo time de front-end."
+              }
+            ]
+          },
+          {
+            "title": "Front-end Engineer Pleno",
+            "period": "mar 2022 – fev 2024",
+            "points": [
+              {
+                "t": "Reconstrução da listagem de anúncios, a página principal do produto, com lançamento nacional em nov/2023."
+              },
+              {
+                "t": "Code reviews sistemáticos com foco em Clean Code e arquitetura; documentação do fluxo de filtros da nova listagem."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "org": "News Soft House",
+        "stack": [
+          "Vue 2 (class components)",
+          "Tailwind CSS",
+          "Integração com back-end em C#"
+        ],
+        "where": "Remoto",
+        "period": "ago 2021 – mar 2022",
+        "roles": [
+          {
+            "title": "Frontend Web Developer",
+            "period": "",
+            "points": [
+              {
+                "t": "Interfaces web para produtos internos, da análise de requisitos à implementação de novas páginas, com ganhos de usabilidade e consistência visual."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "org": "DialHost Internet",
+        "stack": [
+          "Vue 2",
+          "Nuxt 2"
+        ],
+        "where": "Presencial",
+        "period": "abr 2021 – ago 2021",
+        "roles": [
+          {
+            "title": "Desenvolvedor Front-end",
+            "period": "",
+            "points": [
+              {
+                "t": "Novas features com foco em design responsivo, manutenção e correção de bugs em produtos existentes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "projTitle": "Projeto pessoal",
+    "proj": {
+      "name": "YAFA — Yet Another Fitness App",
+      "stack": "Nuxt 3 · Supabase · TypeScript · Tailwind CSS",
+      "text": "Aplicação mobile-first para registro e acompanhamento de treinos: autenticação social, CRUD de treinos e biblioteca com 49 exercícios por grupo muscular. Inclui relatório mensal exportável em PDF, share card para redes sociais, calendário de histórico com streak, onboarding tour com Driver.js e Row Level Security no Supabase para isolar os dados de cada usuário.",
+      "ai": "Desenvolvido com apoio de IA (Claude e Codex) para acelerar prototipação, refatoração e documentação, com revisão crítica das sugestões geradas.",
+      "demoLabel": "Ver demo",
+      "codeLabel": "Código no GitHub",
+      "demo": "https://workout-app-eight-wheat.vercel.app",
+      "code": "https://github.com/kellervmarcelo/workout-app"
+    },
+    "stackTitle": "Stack",
+    "stack": [
+      {
+        "label": "Front-end",
+        "items": "Vue 2/3, Nuxt 3/4, TypeScript, JavaScript (ES2022+), Vite, Sass/SCSS, Tailwind CSS, Pinia, Vuex, Vue Router, Vue i18n"
+      },
+      {
+        "label": "Performance e SEO",
+        "items": "Core Web Vitals, SEO técnico, Lighthouse, PageSpeed Insights, monitoramento de erros (ELK), code splitting, lazy loading, otimização de bundle"
+      },
+      {
+        "label": "Testes",
+        "items": "Jest, Vitest, Vue Test Utils"
+      },
+      {
+        "label": "Deploy",
+        "items": "GitHub Actions (CI/CD), Docker, Vercel, Netlify"
+      },
+      {
+        "label": "Back-end",
+        "items": "Node.js, Supabase, APIs REST, Laravel"
+      },
+      {
+        "label": "UI",
+        "items": "Design Systems, Storybook, bibliotecas de componentes, acessibilidade (WCAG, ARIA), mobile-first e responsivo"
+      }
+    ],
+    "eduTitle": "Formação e idiomas",
+    "edu": [
+      {
+        "k": "Formação",
+        "v": "Bacharelado em Ciência da Computação, UNESC · 2019–2022"
+      },
+      {
+        "k": "Cursos",
+        "v": "Complete Vue Mastery 2021 (Vuex, Composition API, Router) · Vue.js Completo · UI Design Avançado"
+      },
+      {
+        "k": "Idiomas",
+        "v": "Português nativo · Inglês avançado profissional (intercâmbio)"
+      }
+    ],
+    "contactTitle": "Contato",
+    "contactText": "Conversas sobre vagas de front-end, de preferência remotas, são bem-vindas.",
+    "email": "marcelokeller.dev@gmail.com",
+    "github": "github.com/kellervmarcelo",
+    "githubUrl": "https://github.com/kellervmarcelo",
+    "linkedin": "LinkedIn",
+    "linkedinUrl": "https://www.linkedin.com/in/kellervmarcelo/"
+  },
+  "en": {
+    "nav": {
+      "results": "Results",
+      "exp": "Experience",
+      "proj": "Project",
+      "stack": "Stack",
+      "contact": "Contact"
+    },
+    "role": "Senior Front-end Engineer",
+    "location": "Criciúma, SC, Brazil · Remote",
+    "heroLine": "Over 5 years building interfaces in Vue and Nuxt, focused on performance and Core Web Vitals, on a platform with millions of daily visits.",
+    "ctaExp": "See experience",
+    "ctaContact": "Get in touch",
+    "ctaCv": "Download résumé (PDF)",
+    "ctaCvShort": "Download CV",
+    "form": {
+      "stepOf": "of 3",
+      "q1": "What's your name?",
+      "ph1": "Your name",
+      "q2": "What would you like to talk about?",
+      "opts": [
+        {
+          "t": "A front-end role"
+        },
+        {
+          "t": "A freelance project"
+        },
+        {
+          "t": "Just exchanging ideas"
+        }
+      ],
+      "q3": "How can I reply?",
+      "phEmail": "you@company.com",
+      "phMsg": "Anything to add? (optional)",
+      "next": "Continue",
+      "back": "Back",
+      "send": "Send",
+      "errName": "Tell me your name to continue.",
+      "errEmail": "Enter a valid email.",
+      "thanks": "Thank you,",
+      "thanks2": "I got your message. I'll reply soon.",
+      "again": "Send another message",
+      "or": "Or write directly to"
+    },
+    "flipPre": "Interfaces focused on",
+    "flip": [
+      {
+        "t": "performance"
+      },
+      {
+        "t": "Core Web Vitals"
+      },
+      {
+        "t": "technical SEO"
+      },
+      {
+        "t": "architecture"
+      }
+    ],
+    "sum": [
+      {
+        "k": "Today",
+        "v": "Freelance, full-stack"
+      },
+      {
+        "k": "Base",
+        "v": "Vue · Nuxt · TypeScript"
+      },
+      {
+        "k": "Focus",
+        "v": "Core Web Vitals · technical SEO"
+      },
+      {
+        "k": "Experience",
+        "v": "5+ years"
+      },
+      {
+        "k": "Education",
+        "v": "Computer Science · UNESC"
+      }
+    ],
+    "resultsTitle": "Measured results",
+    "results": [
+      {
+        "delta": "−38%",
+        "label": "JS bundle",
+        "before": "4,816 KB",
+        "after": "2,989 KB",
+        "text": "Within one quarter, by splitting third-party dependencies and removing duplicates."
+      },
+      {
+        "delta": "−91%",
+        "label": "Font weight",
+        "before": "351 KB",
+        "after": "32 KB",
+        "text": "Subsetting done with the UI/UX team: from 8 files down to 4."
+      },
+      {
+        "delta": "+30%",
+        "label": "Listing page performance",
+        "before": "—",
+        "after": "Score 98",
+        "text": "Rebuild of the product's main page, with Blade SSR and Vue only where interaction is needed. Score 98 in accessibility, SEO and best practices. Nationwide launch in Nov 2023."
+      },
+      {
+        "delta": "+7",
+        "label": "Lighthouse points",
+        "before": "—",
+        "after": "—",
+        "text": "Critical resource prioritization reorganized around Core Web Vitals."
+      }
+    ],
+    "expTitle": "Experience",
+    "jobs": [
+      {
+        "org": "Freelance",
+        "stack": [
+          "PHP",
+          "Vue.js",
+          "Nuxt",
+          "Vercel",
+          "Google Sheets",
+          "Apps Script"
+        ],
+        "where": "Remote",
+        "period": "Jun 2026 – present",
+        "roles": [
+          {
+            "title": "Full-stack Developer",
+            "period": "",
+            "points": [
+              {
+                "t": "Audited a production PHP SaaS and fixed critical security flaws (publicly exposed backups and credentials); organized version control and shipped UX and conversion improvements."
+              },
+              {
+                "t": "Built and published a book club website in Nuxt (Vercel), with Google Sheets via Apps Script as a lightweight backend."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "org": "Atlas Technologies",
+        "stack": [
+          "Vue",
+          "Nuxt 2/3",
+          "TypeScript",
+          "Vue i18n",
+          "Blade (SSR)",
+          "Laravel",
+          "Driver.js",
+          "Lighthouse",
+          "Core Web Vitals"
+        ],
+        "where": "Remote",
+        "period": "Mar 2022 – Jan 2026",
+        "roles": [
+          {
+            "title": "Senior Front-end Engineer I",
+            "period": "Dec 2024 – Jan 2026",
+            "points": [
+              {
+                "t": "Front-end technical consultant to three teams, with code review centered on performance, Core Web Vitals, technical SEO and architecture."
+              },
+              {
+                "t": "Reviewed RFCs and technical documents and supported Tech Leads and PMs in roadmap prioritization and technical impact analysis."
+              },
+              {
+                "t": "Ran performance audits (LCP and payload) on the main pages and took part in the Nuxt 2 to Nuxt 3 migration."
+              },
+              {
+                "t": "Created a centralized feature flag component (Vue/TypeScript), the code review checklist and the consultant onboarding wiki."
+              },
+              {
+                "t": "Took part in monthly developer reviews and in building individual development plans."
+              }
+            ]
+          },
+          {
+            "title": "Front-end Engineer III",
+            "period": "Feb 2024 – Dec 2024",
+            "points": [
+              {
+                "t": "Performance Advocates initiative: analysis of performance and SEO bottlenecks across the platform."
+              },
+              {
+                "t": "Cut the JS bundle by 38% and font weight by 91%; gained 7 Lighthouse points by reprioritizing critical resources."
+              },
+              {
+                "t": "Proposed indexing the listing filters, which produced new SEO pages; took part in the UK internationalization with Vue i18n."
+              },
+              {
+                "t": "Wrote best-practice documentation adopted as a reference by the front-end team."
+              }
+            ]
+          },
+          {
+            "title": "Front-end Engineer",
+            "period": "Mar 2022 – Feb 2024",
+            "points": [
+              {
+                "t": "Rebuilt the ads listing, the product's main page, with a nationwide launch in Nov 2023."
+              },
+              {
+                "t": "Systematic code reviews focused on Clean Code and architecture; documented the filter flow of the new listing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "org": "News Soft House",
+        "stack": [
+          "Vue 2 (class components)",
+          "Tailwind CSS",
+          "C# back-end integration"
+        ],
+        "where": "Remote",
+        "period": "Aug 2021 – Mar 2022",
+        "roles": [
+          {
+            "title": "Frontend Web Developer",
+            "period": "",
+            "points": [
+              {
+                "t": "Web interfaces for internal products, from requirements analysis to implementing new pages, improving usability and visual consistency."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "org": "DialHost Internet",
+        "stack": [
+          "Vue 2",
+          "Nuxt 2"
+        ],
+        "where": "On-site",
+        "period": "Apr 2021 – Aug 2021",
+        "roles": [
+          {
+            "title": "Front-end Developer",
+            "period": "",
+            "points": [
+              {
+                "t": "New features with a focus on responsive design, plus maintenance and bug fixing on existing products."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "projTitle": "Personal project",
+    "proj": {
+      "name": "YAFA — Yet Another Fitness App",
+      "stack": "Nuxt 3 · Supabase · TypeScript · Tailwind CSS",
+      "text": "Mobile-first app for logging and tracking workouts: social login, workout CRUD and a library of 49 exercises by muscle group. Includes a monthly report exportable as PDF, a share card for social networks, a history calendar with streaks, an onboarding tour with Driver.js and Supabase Row Level Security to isolate each user's data.",
+      "ai": "Built with AI assistance (Claude and Codex) to speed up prototyping, refactoring and documentation, with critical review of the suggestions.",
+      "demoLabel": "View demo",
+      "codeLabel": "Code on GitHub",
+      "demo": "https://workout-app-eight-wheat.vercel.app",
+      "code": "https://github.com/kellervmarcelo/workout-app"
+    },
+    "stackTitle": "Stack",
+    "stack": [
+      {
+        "label": "Front-end",
+        "items": "Vue 2/3, Nuxt 3/4, TypeScript, JavaScript (ES2022+), Vite, Sass/SCSS, Tailwind CSS, Pinia, Vuex, Vue Router, Vue i18n"
+      },
+      {
+        "label": "Performance and SEO",
+        "items": "Core Web Vitals, technical SEO, Lighthouse, PageSpeed Insights, error monitoring (ELK), code splitting, lazy loading, bundle optimization"
+      },
+      {
+        "label": "Testing",
+        "items": "Jest, Vitest, Vue Test Utils"
+      },
+      {
+        "label": "Deploy",
+        "items": "GitHub Actions (CI/CD), Docker, Vercel, Netlify"
+      },
+      {
+        "label": "Back-end",
+        "items": "Node.js, Supabase, REST APIs, Laravel"
+      },
+      {
+        "label": "UI",
+        "items": "Design Systems, Storybook, component libraries, accessibility (WCAG, ARIA), mobile-first and responsive"
+      }
+    ],
+    "eduTitle": "Education and languages",
+    "edu": [
+      {
+        "k": "Degree",
+        "v": "B.Sc. in Computer Science, UNESC · 2019–2022"
+      },
+      {
+        "k": "Courses",
+        "v": "Complete Vue Mastery 2021 (Vuex, Composition API, Router) · Vue.js Completo · Advanced UI Design"
+      },
+      {
+        "k": "Languages",
+        "v": "Portuguese native · English professional proficiency (exchange program)"
+      }
+    ],
+    "contactTitle": "Contact",
+    "contactText": "I'm happy to talk about front-end roles, preferably remote.",
+    "email": "marcelokeller.dev@gmail.com",
+    "github": "github.com/kellervmarcelo",
+    "githubUrl": "https://github.com/kellervmarcelo",
+    "linkedin": "LinkedIn",
+    "linkedinUrl": "https://www.linkedin.com/in/kellervmarcelo/"
+  }
+}

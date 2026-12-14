@@ -1,1 +1,74 @@
-@import "tailwindcss";
+/*
+ * Tailwind v4 sem Preflight: o design traz o próprio reset (mínimo) e foi
+ * desenhado sobre os estilos padrão do navegador. Usar o Preflight mudaria,
+ * por exemplo, o sublinhado padrão dos links do contato.
+ */
+@layer theme, base, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* ------------------------------------------------------------------ tokens */
+/* Valores literais de docs/handoff/design/Main.desktop.dc.html. */
+@theme {
+  --color-*: initial;
+
+  --color-bg: #0e1013; /* fundo */
+  --color-surface: #15181d; /* fundo da foto/superfícies */
+  --color-ink: #eceae4; /* texto */
+  --color-ink-2: #c9c8c2; /* texto secundário */
+  --color-ink-3: #d2d0c8; /* texto secundário (listas, stack) */
+  --color-muted: #a9adae;
+  --color-muted-strong: #8b8f90;
+  --color-placeholder: #8f9394;
+  --color-accent: #f7a8be; /* rosa cerejeira */
+  --color-bar-before: #5b5e5e;
+  --color-warn: #e9c46a; /* erro de formulário */
+  --color-white: #fff;
+  --color-line: rgba(236, 234, 228, 0.22); /* bordas/linhas */
+  --color-line-hero: rgba(236, 234, 228, 0.18);
+
+  --container-page: 1240px;
+}
+
+@theme inline {
+  --font-*: initial;
+
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-hanken), Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+/* -------------------------------------------------------------- reset base */
+/* Reset do design, na íntegra. */
+@layer base {
+  body {
+    margin: 0;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+
+  /* Evita o "flash" branco do navegador ao rolar além das bordas da página. */
+  html {
+    background: var(--color-bg);
+  }
+}

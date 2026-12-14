@@ -1,0 +1,36 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-14T17:41:15Z"
+ },
+ "title": "Portfólio — Marcelo Keller Vieira",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 6300,
+   "title": "Portfólio · desktop",
+   "expand": "fill"
+  },
+  "Mobile.dc.html": {
+   "x": 1360,
+   "y": 0,
+   "w": 390,
+   "h": 8600,
+   "title": "Portfólio · celular",
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Mobile.dc.html"
+ ],
+ "notes": {},
+ "designSystems": []
+}
